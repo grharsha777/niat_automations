@@ -1,3 +1,7 @@
 playwright==1.48.0
-groq==0.9.0
+groq>=1.4.0
+mistralai>=1.0.0
+requests>=2.31.0
 # Playwright browsers need to be installed: playwright install
+# After installing dependencies, run: playwright install
+# Updated: random interval (10-60 min) between submissions

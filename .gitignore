@@ -28,3 +28,8 @@ Thumbs.db
 # Environment
 .env
 .env.local
+
+# NIAT automation logs
+niat_automation_logs/
+# Antigravity IDE cache directory
+.gemini/antigravity-ide/
